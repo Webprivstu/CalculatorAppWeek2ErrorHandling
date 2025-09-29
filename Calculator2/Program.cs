@@ -1,4 +1,6 @@
-﻿calculatorApp();
+﻿//switch case version
+
+calculatorApp();
 
 
 void calculatorApp()
